@@ -1,10 +1,5 @@
 import matplotlib.pyplot as plt
 from random import random,randint
-from pathlib import Path
-
-#Assign path of csv file
-path = Path.home() / "D:" / "Engineering scripting"/ "Fourier transform" /"data.csv"
-
 
 #Random sign function
 sign = lambda x: -1 if x < 0.5 else 1
@@ -32,7 +27,7 @@ sig_x = [step * i for i in range(len(sig_y))]
 
 import csv
 
-with open(path, "w", newline="") as file:
+with open("data.csv", "w", newline="") as file:
     writer = csv.writer(file)
 
     writer.writerow(["x", "y"])
