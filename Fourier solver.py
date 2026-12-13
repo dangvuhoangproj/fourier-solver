@@ -1,9 +1,7 @@
 #Access data file
 import numpy as np
-from pathlib import Path
-path = Path.home() / "D:" / "Engineering scripting"/ "Fourier transform" /"data.csv"
 
-data = np.loadtxt(path, delimiter=",", skiprows=1)
+data = np.loadtxt("data.csv", delimiter=",", skiprows=1)
 #Retrieve data
 x = data[:, 0].tolist()
 y = data[:, 1].tolist()
